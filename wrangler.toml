@@ -1,8 +1,7 @@
-name = "edgetunnel-vpngate"
-main = "_worker.js"
+name = "gate-edge-2027"
+pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
 compatibility_flags = ["nodejs_compat"]
-keep_vars = true
 
 [observability]
 enabled = true
@@ -17,5 +16,3 @@ id = "8ae1bf7e7f5b42348a76fdc8e150f412"
 
 
 
-
-# redeploy with KV binding
